@@ -22,7 +22,7 @@ spec:
           effect: "NoSchedule"
       containers:
         - name: server
-          image: mohadevv/smart-inventory-server:latest
+          image: hassanelwy/smart-inventory-server #we changed the image to rebuilt changes in server 
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3000
